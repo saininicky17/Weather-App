@@ -1,0 +1,26 @@
+# Virtual environment
+env/
+.venv/
+
+# Django specific files
+*.log
+*.pot
+*.pyc
+__pycache__/
+
+# Database file
+db.sqlite3
+
+# Media files (if you have them)
+media/
+
+# For local development settings and secrets
+.env
+local_settings.py
+
+# IDE-specific files (e.g., VS Code)
+.vscode/
+.idea/
+
+# Static files collected for deployment
+static/
